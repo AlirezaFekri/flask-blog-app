@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}edit posts{% endblock %}
+
+    {% block content %}
+    <form method="POST" style="text-align: center;">
+        <h1>ویرایش پست</h1>
+        <p>title : <input type="text" name="title" value="{{ post.title }}"></p>
+        <p>body : <textarea name="body">{{ post.body }}</textarea></p>
+        <p><input type="submit" value="بروزرسانی"></p>
+    </form>
+    {% endblock %}

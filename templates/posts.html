@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}posts{% endblock %}
+
+    {% block content %}
+
+    {% if posts %}
+    <a href="/add/post">افزودن پست</a>
+    <table width="100%" border="1px">
+        <tr>
+            <th>title</th>
+            <th>body</th>
+        </tr>
+        {% for post in posts %}
+        <tr>
+            <td>{{ post.title }}</td>
+            <td>{{ post.body }}</td>
+            <td><a href="/delete/post/{{ post.id }}">حذف</a>
+                /
+                <a href="/show/post/{{post.id}}">ویرایش</a>
+            </td>
+            
+        </tr>
+        {% endfor %}
+    </table>
+
+    {% else %}
+    <h1>پستی جهت نمایش وجود ندارد</h1>
+    {% endif %}
+    {% endblock %}

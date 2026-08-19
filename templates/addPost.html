@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}add posts{% endblock %}
+
+    {% block content %}
+    <form method="POST" style="text-align: center;">
+        <h1>افزودن پست</h1>
+        <p>title : <input type="text" name="title"></p>
+        <p>body : <textarea name="body"></textarea></p>
+        <p><input type="submit" value="ذخیره کردن"></p>
+    </form>
+    {% endblock %}
